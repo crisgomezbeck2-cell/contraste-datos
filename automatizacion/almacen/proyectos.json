@@ -27668,11 +27668,15 @@
 },
 "18334-10": {
 "etapa": "Segundo trámite constitucional (C.Diputados) Discusión general",
+"idCamara": "19012",
 "ingreso": "2026-06-10",
 "iniciativa": "Mensaje",
 "leynro": "",
-"origen": "Cámara de Diputados",
-"titulo": "Aprueba la \"Enmienda del Artículo VI del Estatuto del Organismo Internacional de Energía Atómica\", aprobada por la Conferencia General del Organismo, celebrada el 1 de octubre de 1999 en Viena, Austria",
+"ministerios": [
+"Ministerio de Relaciones Exteriores"
+],
+"origen": "Senado",
+"titulo": "Aprueba la &quot;Enmienda del Artículo VI del Estatuto del Organismo Internacional de Energía Atómica&quot;, aprobada por la Conferencia General del Organismo, celebrada el 1 de octubre de 1999 en Viena, Austria",
 "tituloSenado": "Aprueba la \"Enmienda del Artículo VI del Estatuto del Organismo Internacional de Energía Atómica\", aprobada por la Conferencia General del Organismo, celebrada el 1 de octubre de 1999 en Viena, Austria",
 "tramVisto": "2026-11-20",
 "tramites": [
@@ -31773,6 +31777,16 @@
 "iso": "2026-11-17"
 },
 "urgencia": "Discusión inmediata"
+},
+"18940-05": {
+"idCamara": "19610",
+"ingreso": "2026-12-01",
+"iniciativa": "Mensaje",
+"ministerios": [
+"Ministerio de Hacienda"
+],
+"origen": "Cámara de Diputados",
+"titulo": "Otorga reajuste general de remuneraciones a los trabajadores del sector público, concede aguinaldos que señala, concede otros beneficios que indica, y modifica diversos cuerpos legales"
 },
 "2703-12": {
 "etapa": "Archivado",

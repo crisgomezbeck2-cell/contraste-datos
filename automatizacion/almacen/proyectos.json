@@ -27918,6 +27918,16 @@
 },
 "urgencia": "Suma"
 },
+"18378-18": {
+"idCamara": "19063",
+"ingreso": "2026-06-19",
+"iniciativa": "Mensaje",
+"ministerios": [
+"Ministerio de Justicia y de Derechos Humanos"
+],
+"origen": "Cámara de Diputados",
+"titulo": "Fortalece el ejercicio de la responsabilidad parental"
+},
 "18384-08": {
 "etapa": "Tramitación terminada Ley N° 21.833 (Diario Oficial del 31/07/2026)",
 "idCamara": "19062",

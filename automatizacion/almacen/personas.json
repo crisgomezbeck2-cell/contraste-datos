@@ -441,7 +441,7 @@
 ],
 [
 "2026-03-11",
-"2030-03-10",
+"2026-12-17",
 "Unión Demócrata Independiente"
 ]
 ],
@@ -525,7 +525,7 @@
 ],
 [
 "2026-03-11",
-"2030-03-10",
+"2026-12-17",
 "Renovación Nacional"
 ]
 ],
@@ -2630,6 +2630,32 @@
 ],
 "n": "Fernando Jorge Zamorano Peralta",
 "sexo": "M",
+"vigente": true
+},
+"1265": {
+"corto": "Ruggero Cozzi",
+"m": [
+[
+"2026-12-21",
+"2030-03-10",
+"Renovación Nacional"
+]
+],
+"n": "Ruggero Ignacio Cozzi Elzo",
+"sexo": "M",
+"vigente": true
+},
+"1266": {
+"corto": "Pia Margarit",
+"m": [
+[
+"2026-12-21",
+"2030-03-10",
+"Unión Demócrata Independiente"
+]
+],
+"n": "Pia Carolina Margarit Bahamonde",
+"sexo": "F",
 "vigente": true
 },
 "1487": {

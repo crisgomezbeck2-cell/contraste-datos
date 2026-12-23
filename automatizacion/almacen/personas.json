@@ -2634,6 +2634,7 @@
 },
 "1265": {
 "corto": "Ruggero Cozzi",
+"dist": 11,
 "m": [
 [
 "2026-12-21",
@@ -2642,11 +2643,14 @@
 ]
 ],
 "n": "Ruggero Ignacio Cozzi Elzo",
+"partidoActual": "RN",
+"reg": "",
 "sexo": "M",
 "vigente": true
 },
 "1266": {
 "corto": "Pia Margarit",
+"dist": 9,
 "m": [
 [
 "2026-12-21",
@@ -2655,6 +2659,8 @@
 ]
 ],
 "n": "Pia Carolina Margarit Bahamonde",
+"partidoActual": "UDI",
+"reg": "",
 "sexo": "F",
 "vigente": true
 },
